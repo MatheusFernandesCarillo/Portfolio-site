@@ -1,5 +1,16 @@
 const projetos = [
     {
+        titulo: "Dashboard de Marketing Digital",
+        categoria: "powerbi",
+        imagem: "../imagens/dash5.png",
+        descricao: "Dashboard executivo no Power BI para análise de performance de mídia digital, ROI por canal, funil de conversão e benchmarking de marcas usando Star Schema e DAX.",
+        tags: ["Power BI", "DAX", "SQL"],
+        links: [
+            { tipo: "externo", url: "https://app.powerbi.com/groups/me/reports/70bfb163-320d-4404-af20-62bb1973e82a/6da72fcf2d206605d44a?experience=power-bi", texto: "Ver Dashboard" },
+            { tipo: "analise", url: "https://github.com/MatheusFernandesCarillo/media-performance-dashboard", texto: "Github com README explicado" }
+        ]
+    },
+    {
         titulo: "Dashboard de Vendas",
         categoria: "powerbi",
         imagem: "../imagens/dash4.png",
