@@ -12,6 +12,26 @@
 
 // ---------- LISTA 1: projetos em destaque ----------
 const projetos = [
+
+    
+    {
+        categoria: "e-commerce",
+        titulo: "Amazon Products & Customer Reviews",
+        descricao: "Análise de produtos e avaliações da Amazon utilizando SQL e Power BI, explorando categorias, preços, descontos e indicadores de satisfação dos clientes.",
+        imagem: "imagens/amazon-dashboard.png",
+        alt: "Dashboard de análise de produtos e avaliações da Amazon",
+        links: [
+            {
+                texto: "Abrir dashboard →",
+                url: "https://app.powerbi.com/view?r=eyJrIjoiYmQ1MGE1YjctMmRmZi00ZjZlLWE5YTgtMTM5ZmZhOGJjZDM5IiwidCI6IjgzZWE2ZGJmLTkzYTQtNGZmNy05NTk4LTNhZDA4NWIwNWU4MyJ9"
+            },
+            {
+                texto: "README no GitHub ↗",
+                url: "https://github.com/MatheusFernandesCarillo/amazon-products-reviews-analysis"
+            }
+        ]
+    }
+,
     {
         categoria: "marketing",                  // aparece em "01 · marketing" (a numeração é automática)
         titulo: "Mídia Digital",
