@@ -1,88 +1,109 @@
+/* ============================================================
+   COMO ADICIONAR UM PROJETO
+   ------------------------------------------------------------
+   1. Copie a imagem do projeto para a pasta  imagens/
+   2. Copie um bloco { ... } de uma das listas abaixo, cole no
+      FIM da lista e troque os textos.  Não esqueça da vírgula
+      entre os blocos.
+
+   LISTA 1 (projetos): cards grandes que "empilham" ao rolar.
+   LISTA 2 (projetosExtras): cards pequenos só com imagem e título.
+   ============================================================ */
+
+// ---------- LISTA 1: projetos em destaque ----------
 const projetos = [
     {
-        titulo: "Dashboard de Marketing Digital",
-        categoria: "powerbi",
-        imagem: "../imagens/dash5.png",
-        descricao: "Dashboard executivo no Power BI para análise de performance de mídia digital, ROI por canal, funil de conversão e benchmarking de marcas usando Star Schema e DAX.",
-        tags: ["Power BI", "DAX", "SQL"],
+        categoria: "marketing",                  // aparece em "01 · marketing" (a numeração é automática)
+        titulo: "Mídia Digital",
+        descricao: "ROI, funil de conversão e benchmarking de marcas, com Star Schema e DAX.",
+        imagem: "imagens/dash5.png",
+        alt: "Painel de mídia digital",
         links: [
-            { tipo: "externo", url: "https://app.powerbi.com/groups/me/reports/70bfb163-320d-4404-af20-62bb1973e82a/6da72fcf2d206605d44a?experience=power-bi", texto: "Ver Dashboard" },
-            { tipo: "analise", url: "https://github.com/MatheusFernandesCarillo/media-performance-dashboard", texto: "Github com README explicado" }
+            { texto: "Abrir dashboard →",   url: "https://app.powerbi.com/view?r=eyJrIjoiYWE4NWQ0NmUtZDk5OS00MTdlLTk3MmYtODUyNWM4NzllYmFhIiwidCI6IjgzZWE2ZGJmLTkzYTQtNGZmNy05NTk4LTNhZDA4NWIwNWU4MyJ9" },
+            { texto: "README no GitHub ↗", url: "https://github.com/MatheusFernandesCarillo/media-performance-dashboard" }
         ]
     },
     {
-        titulo: "Dashboard de Vendas",
-        categoria: "powerbi",
-        imagem: "../imagens/dash4.png",
-        descricao: "Análise completa de vendas de supermercado, com insights por período e filial.",
-        tags: ["Power BI", "DAX", "SQL"],
+        categoria: "varejo",
+        titulo: "Vendas de Supermercado",
+        descricao: "Vendas por período, filial, clientes, produtos e desempenho financeiro.",
+        imagem: "imagens/dash4.png",
+        alt: "Painel de vendas",
         links: [
-            { tipo: "externo", url: "../pages/dashboards-powerbi/dashboard-vendas-bi.html", texto: "Ver Dashboard" },
-            { tipo: "analise", url: "../pages/dashboards-analisados/dashboard-supermercado.html", texto: "Análise Completa" }
+            { texto: "Abrir dashboard →",    url: "pages/dashboards-powerbi/dashboard-vendas-bi.html" },
+            { texto: "Análise completa →",   url: "pages/dashboards-analisados/dashboard-supermercado.html" }
         ]
     },
     {
-        titulo: "Dashboard Imobiliário",
-        categoria: "powerbi",
-        imagem: "../imagens/dash3.png",
-        descricao: "Dashboard para análise estratégica do mercado imobiliário: tendências, perfil de clientes e benchmark competitivo",
-        tags: ["Power BI", "DAX", "SQL", "Análise de Mercado"],
+        categoria: "imobiliário",
+        titulo: "Mercado Imobiliário",
+        descricao: "Tendências de mercado, perfil de clientes e benchmark competitivo.",
+        imagem: "imagens/dash3.png",
+        alt: "Painel imobiliário",
         links: [
-            { tipo: "externo", url: "https://app.powerbi.com/view?r=eyJrIjoiMDk4YWJiODAtOTg5OS00ZWQ3LTk0MjgtNzQ4NWQzZjk0ZGI5IiwidCI6IjgzZWE2ZGJmLTkzYTQtNGZmNy05NTk4LTNhZDA4NWIwNWU4MyJ9&pageName=ReportSection&navContentPaneEnabled=false", texto: "Ver Completo" }
-        ]
-    },
-    {
-        titulo: "Dashboard de Jogos",
-        categoria: "python",
-        imagem: "../imagens/dash1.png",
-        descricao: "Análise relacionada a dados de jogos",
-        tags: ["Python", "Plotly", "Pandas", "Numpy"],
-        links: [
-            { tipo: "externo", url: "https://matheusfernandescarillo.github.io/analise-jogos", texto: "Ver Dashboard" },
-            { tipo: "github", url: "https://github.com/MatheusFernandesCarillo/analise-jogos", texto: "Código" }
-        ]
-    },
-    
-    {
-        titulo: "Dashboard de Animes",
-        categoria: "python",
-        imagem: "../imagens/dash2.png",
-        descricao: "Análise baseada nos dados do MyAnimeList",
-        tags: ["Python", "Plotly", "Pandas", "JavaScript", "Seaborn"],
-        links: [
-            { tipo: "externo", url: "https://matheusfernandescarillo.github.io/analise-animes", texto: "Ver Dashboard" },
-            { tipo: "analise", url: "https://github.com/MatheusFernandesCarillo/analise-animes", texto: "Código" }
+            { texto: "Abrir dashboard →", url: "https://app.powerbi.com/view?r=eyJrIjoiMDk4YWJiODAtOTg5OS00ZWQ3LTk0MjgtNzQ4NWQzZjk0ZGI5IiwidCI6IjgzZWE2ZGJmLTkzYTQtNGZmNy05NTk4LTNhZDA4NWIwNWU4MyJ9&pageName=ReportSection&navContentPaneEnabled=false" }
         ]
     }
+    // ,{ ...novo projeto aqui... }
+];
+
+// ---------- LISTA 2: projetos menores (Python etc.) ----------
+const projetosExtras = [
+    {
+        titulo: "Análise de Jogos · Python ↗",
+        imagem: "imagens/dash1.png",
+        alt: "Dashboard de análise de jogos",
+        url: "https://matheusfernandescarillo.github.io/analise-jogos"
+    },
+    {
+        titulo: "Animes (MyAnimeList) · Python ↗",
+        imagem: "imagens/dash2.png",
+        alt: "Dashboard de análise de animes (MyAnimeList)",
+        url: "https://matheusfernandescarillo.github.io/analise-animes"
+    }
+    // ,{ ...novo projeto aqui... }
+];
+
+/* ============================================================
+   A PARTIR DAQUI NÃO PRECISA MEXER
+   ============================================================ */
+
+// Cores dos cards grandes (se acabarem, volta ao primeiro). Cada um: fundo, borda, cor do texto.
+const paletas = [
+    { fundo: "#11142a", borda: "#2b3158", texto: "#aab2c8" },
+    { fundo: "#1a1424", borda: "#4a3050", texto: "#bdb3c9" },
+    { fundo: "#101d20", borda: "#28494c", texto: "#a9c2c3" },
+    { fundo: "#1b1a10", borda: "#4d4a28", texto: "#c2c0a0" },
+    { fundo: "#1a1414", borda: "#502e2e", texto: "#c9b3b3" }
 ];
 
 function renderizarProjetos() {
-    const container = document.getElementById('container-projetos');
-    if (!container) return;
+    const destaque = document.getElementById('projetos-destaque');
+    if (destaque) {
+        destaque.innerHTML = projetos.map((p, i) => {
+            const c = paletas[i % paletas.length];
+            const num = String(i + 1).padStart(2, '0');
+            return `
+<article style="position: sticky; top: ${24 + i * 24}px; background: ${c.fundo}; border: 1px solid ${c.borda}; border-radius: 24px; padding: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px; box-shadow: 0 -12px 40px rgba(0,0,0,0.5)">
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="font-family: 'JetBrains Mono', monospace; color: #c6f432">${num} · ${p.categoria}</div>
+<h3 style="margin: 0; font-family: Sora, sans-serif; font-size: 28px; line-height: 1.2">${p.titulo}</h3>
+<p style="margin: 0; color: ${c.texto}">${p.descricao}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px">${(p.links || []).map(l => `<a href="${l.url}" style="padding: 10px 0; font-weight: 600">${l.texto}</a>`).join('')}</div>
+</div>
+<img src="${p.imagem}" alt="${p.alt || p.titulo}" style="flex: 1.8 1 440px; min-width: 0; width: 100%; height: auto; border-radius: 14px">
+</article>`;
+        }).join('');
+    }
 
-    container.innerHTML = projetos.map(p => `
-        <div class="project-card fade-in visible" data-category="${p.categoria}">
-            <div class="project-image">
-                <img src="${p.imagem}" alt="${p.titulo}">
-            </div>
-            <div class="project-content">
-                <h3>${p.titulo}</h3>
-                <p>${p.descricao}</p>
-                <div class="project-tags">
-                    ${p.tags.map(tag => `<span class="project-tag">${tag}</span>`).join('')}
-                </div>
-                <div class="project-links">
-                    ${p.links.map(l => {
-                        let icone = l.tipo === 'github' ? 'fab fa-github' : (l.tipo === 'analise' ? 'fas fa-file-alt' : 'fas fa-external-link-alt');
-                        return `<a href="${l.url}" class="project-link" target="_blank">
-                                    <i class="${icone}"></i> ${l.texto}
-                                </a>`;
-                    }).join('')}
-                </div>
-            </div>
-        </div>
-    `).join('');
+    const extras = document.getElementById('projetos-extras');
+    if (extras) {
+        extras.innerHTML = projetosExtras.map(p => `
+<a class="rev" href="${p.url}" style="flex: 1 1 320px; min-width: 0; color: #eef1fa; display: flex; flex-direction: column; gap: 12px">
+<img src="${p.imagem}" alt="${p.alt || p.titulo}" style="display: block; width: 100%; height: auto; border-radius: 18px">
+<span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 20px">${p.titulo}</span>
+</a>`).join('');
+    }
 }
 
-// Inicia a renderização
 document.addEventListener('DOMContentLoaded', renderizarProjetos);
